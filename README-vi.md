@@ -1,3 +1,5 @@
+[English](README.md) | **Tiếng Việt**
+
 # 🚗 StudentBot — Bot Telegram quản lý học viên lái xe
 
 Bot Telegram dành cho giáo viên dạy lái xe: quản lý học viên, lịch học, thanh toán và công nợ, lịch thi, xe tập, nhắc nhở tự động và báo cáo. Toàn bộ chạy trên **Google Apps Script**, dữ liệu lưu trong **Google Sheets**, không cần máy chủ riêng, không tốn chi phí hạ tầng.

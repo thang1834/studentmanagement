@@ -1,3 +1,5 @@
+**English** | [Tiếng Việt](README-vi.md)
+
 # StudentBot — Driving School Management on Telegram
 
 A multi-teacher Telegram bot for driving instructors: students, lesson schedules, tuition payments and debt, exam dates, training vehicles, automatic reminders, and reports — running entirely on **Google Apps Script** with **Google Sheets** as the database. No server, no infrastructure cost.
