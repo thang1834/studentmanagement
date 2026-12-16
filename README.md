@@ -74,4 +74,4 @@ Tokens and configuration live in Script Properties, never in source. Only the ad
 
 ## License
 
-No license file yet — all rights reserved by the author. <!-- TODO: add a LICENSE file (e.g. MIT) if you want others to reuse this -->
+MIT — see [`LICENSE`](LICENSE).
