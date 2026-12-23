@@ -76,4 +76,4 @@ Tokens and configuration live in Script Properties, never in source. Only the ad
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MITNC-1.0 (source-available, not OSI-approved; earlier releases keep old license) - see LICENSE.
